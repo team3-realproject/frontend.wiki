@@ -8,5 +8,5 @@
 
 ## 트러블 슈팅
 <a href="https://github.com/team3-realproject/frontend/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%B6%A9%EB%8F%8C-%EB%AC%B8%EC%A0%9C">📌 패키지 충돌 문제<a/><br/>
-<a href="https://github.com/team3-realproject/frontend/wiki/Stomp-%EB%B2%84%EC%A0%84-%EB%AC%B8%EC%A0%9C"> Stomp 버전 문제<a/><br/>
+<a href="https://github.com/team3-realproject/frontend/wiki/Stomp-%EB%B2%84%EC%A0%84-%EB%AC%B8%EC%A0%9C"> 📌 Stomp 버전 문제<a/><br/>
 <a href="https://github.com/team3-realproject/frontend/wiki/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%82%AC%EC%A7%84-%EC%88%98%EC%A0%95">📌 게시물 사진 수정<a/><br/>
