@@ -1,4 +1,4 @@
-###📍 월급날 까지의 d-day를 계산해 메인페이지의 carousel에 출력하자!
+### 📍 월급날 까지의 d-day를 계산해 메인페이지의 carousel에 출력하자!
 
 사용된 라이브러리 : antd -> 캐러샐구현, momentJs -> d-day 로직구현 
 
